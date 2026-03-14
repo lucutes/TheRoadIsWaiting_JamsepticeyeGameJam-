@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87f29a0e6b747d714ad4c1625cc3d700, type: 3}
+  m_Name: Default
+  m_EditorClassIdentifier: Assembly-CSharp::Game.RenderSettingsData
+  Display:
+    FullScreenMode: 1
+    Width: 640
+    Height: 480
+    RefreshRate: 60
+  FogColor: {r: 0.21337666, g: 0.25355765, b: 0.3301887, a: 1}
+  FogDistance: 25
